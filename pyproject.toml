@@ -1,0 +1,13 @@
+[project]
+name = "pitchbuddy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai>=0.177.0",
+    "elevenlabs>=2.14.0",
+    "fastmcp>=2.12.2",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+]
